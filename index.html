@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de notas</title>
+    <script src="controle.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="divPai">
+        <h2>Controle de Notas 📝</h2>
+
+        <input type="text" id="nome" placeholder="Digite o Nome do Aluno">
+        <input type="number" id="nota1" placeholder="Digite a Primeira Nota">
+        <input type="number" id="nota2" placeholder="Digite a Segunda Nota">
+        <button id="btnCadastrar">Cadastrar Média</button>
+        
+        <h2>Remoção de aluno específico</h2>
+        <input type="text" id="nomeRemover" placeholder="Digite o Nome do Aluno">
+        <button id="btnRemover">Remover</button>
+
+        <div class="lista">
+            <h3>Lista de Alunos Aprovados: ✅</h3>
+            <p id="listaAprovados"></p>
+        </div>
+
+        <div class="lista">
+            <h3>Lista de Alunos Reprovados: ❌</h3>
+            <p id="listaReprovados"></p>
+        </div>
+
+        <div class="lista">
+            <h3>Lista de Top 5 Alunos com Média 10</h3>
+            <p id="listaTop5Com10"></p>
+        </div>
+    </div>
+</body>
+
+</html>
